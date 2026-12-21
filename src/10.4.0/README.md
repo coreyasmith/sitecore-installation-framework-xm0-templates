@@ -28,8 +28,8 @@ XM Single (XM0) templates for [Sitecore 10.4][1]. These templates install a full
    - `Sitecore.IdentityServer.UpgradeScripts.9.0.zip` (_Identity Server Upgrade Script_ for _On-premises deployments_)
    - `Sitecore.ManagementServices 5.2.129.scwdp.zip`
    - `Sitecore.PowerShell.Extensions-9.0.2-IAR.scwdp.zip`
-   - `Sitecore 10.4.2 rev. 014548 PRE (XM) (OnPrem)_cm.cumulative.delta.scwdp.zip`[^1] (extract from `Sitecore 10.4.2 rev. 014548 (CUMULATIVE DELTA WDP XM1 packages).zip`)
-   - `Sitecore.IdentityServer 8.0 rev. 37 (OnPrem)_identityserver.cumulative.delta.scwdp.zip`[^1] (extract from `Sitecore 10.4.2 rev. 014548 (CUMULATIVE DELTA WDP XM1 packages).zip`)
+   - `Sitecore 10.4.2 rev. 014909 PRE (XM) (OnPrem)_cm.cumulative.delta.scwdp.zip`[^1] (extract from `Sitecore 10.4.2 rev. 014909 (CUMULATIVE DELTA WDP XM1 packages).zip`)
+   - `Sitecore.IdentityServer 8.0 rev. 37 (OnPrem)_identityserver.cumulative.delta.scwdp.zip`[^1] (extract from `Sitecore 10.4.2 rev. 014909 (CUMULATIVE DELTA WDP XM1 packages).zip`)
    - `SC Hotfix-PDXP-22057-1 JSS 22.0.0.zip` (Cumulative hotfixes for Sitecore Headless Rendering 22)
    - `SC Hotfix-PDXP-22153-1 GraphQL 8.0.0.zip` (Cumulative hotfixes for Sitecore Headless Rendering 22)
    - `SC Hotfix-PDXP-32433-1 Layout Service 10.0.0.zip` (Cumulative hotfixes for Sitecore Headless Rendering 22)

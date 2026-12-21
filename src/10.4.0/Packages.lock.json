@@ -42,14 +42,14 @@
             "Sha256": "01F79DAF2243FD88C8887ED2254BA613EA04A466352882C786ECC7080F9E96D9"
         },
         {
-            "Name": "Sitecore 10.4.2 rev. 014548 PRE (XM) (OnPrem)_cm.cumulative.delta.scwdp.zip",
-            "Length": 38059881,
-            "Sha256": "0ACF86254B5020572722CC54615A8CA0BDD1892CAEB0DBD93558242634911F7D"
+            "Name": "Sitecore 10.4.2 rev. 014909 PRE (XM) (OnPrem)_cm.cumulative.delta.scwdp.zip",
+            "Length": 38074318,
+            "Sha256": "A7B1809CB16A0599F761EBD7D26E555EC960AEEE2188EDC1EBE8280A52C773D2"
         },
         {
             "Name": "Sitecore.IdentityServer 8.0 rev. 37 (OnPrem)_identityserver.cumulative.delta.scwdp.zip",
             "Length": 2783,
-            "Sha256": "9888B4E47221C3CFECC675A6F2D466D55BB6697CDD55D4EC3CDC8833069AC327"
+            "Sha256": "C26BC1F9E34D097EB3504144B7EE84122B49BEBE3912CCDD7F12DA4947B556C7"
         },
         {
             "Name": "SC Hotfix-PDXP-22057-1 JSS 22.0.0.zip",
