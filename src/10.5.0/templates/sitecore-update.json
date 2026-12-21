@@ -37,7 +37,7 @@
             "Type": "TransformXmlDoc",
             "Params": {
                 "RootDirectoryPath": "[variable('Site.PhysicalPath')]",
-                "XdtDirectory": "[joinpath(variable('Files.Directory'), '10.5.1-rev-014687', 'xdts')]"
+                "XdtDirectory": "[joinpath(variable('Files.Directory'), '10.5.1-rev-014791', 'xdts')]"
             }
         },
         "StartAppPool": {
