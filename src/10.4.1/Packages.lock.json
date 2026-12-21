@@ -37,6 +37,11 @@
             "Sha256": "01F79DAF2243FD88C8887ED2254BA613EA04A466352882C786ECC7080F9E96D9"
         },
         {
+            "Name": "themes-for-sitecore-0.11.0.scwdp.zip",
+            "Length": 8137607,
+            "Sha256": "49DEF99A1C0CFBABF3131CDE8B122379B85844E4150BF87110BA22F7D39E8213"
+        },
+        {
             "Name": "Sitecore 10.4.2 rev. 014909 PRE (XM) (OnPrem)_cm.delta.scwdp.zip",
             "Length": 37070014,
             "Sha256": "BA1974170AB07ACED3EFBBA352C10252B930759DCA8A750120A001F5A6AA1B3D"

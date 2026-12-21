@@ -6,7 +6,7 @@ XM0 is the most lightweight Sitecore configuration. Sitecore has provided XP Sin
 
 ## 🌠 Features
 
-Each XM0 template installs a fully updated headless stack with [Sitecore Experience Accelerator (SXA)][4], [Headless Services][5] (or [JavaScript Services][6]), [Sitecore PowerShell Extensions (SPE)][7], and [Sitecore Management Services][8] (for versions that support it). Module versions for each template have been selected based on the published module compatibility tables:
+Each XM0 template installs a fully updated headless stack with [Sitecore Experience Accelerator (SXA)][4], [Headless Services][5] (or [JavaScript Services][6]), [Sitecore PowerShell Extensions (SPE)][7], plus [Sitecore Management Services][8] and [Themes for Sitecore][18] for versions that support them. Module versions for each template have been selected based on the published module compatibility tables:
 
 - [Sitecore modules compatibility table for Sitecore XP 7.5—9.3][9]
 - [Sitecore modules compatibility table for Sitecore XP 10.0 and later versions][10]
@@ -72,3 +72,4 @@ Everything is provided "as is", without warranty of any kind. Use at your own ri
 [15]: https://developers.sitecore.com/downloads/Sitecore_Stream_for_Platform_DXP
 [16]: https://developers.sitecore.com/downloads/Sitecore_Publishing_Service_Module
 [17]: https://developers.sitecore.com/downloads
+[18]: https://github.com/AdamNaj/ThemesForSitecore

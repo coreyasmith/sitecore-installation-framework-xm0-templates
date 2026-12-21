@@ -11,6 +11,7 @@ XM Single (XM0) templates for [Sitecore 10.5][1]. These templates install a full
 | Sitecore Headless Rendering 23.0.0 | <https://developers.sitecore.com/downloads/Sitecore_Headless_Rendering/23x/Sitecore_Headless_Rendering_2300> |
 | Sitecore Management Services 5.2.129 | <https://developers.sitecore.com/downloads/Sitecore_CLI/7x/Sitecore_CLI_7024> |
 | Sitecore PowerShell Extensions 9.0.2 | <https://github.com/SitecorePowerShell/Console/releases/download/9.0.2/Sitecore.PowerShell.Extensions-9.0.2-IAR.scwdp.zip> |
+| Themes for Sitecore 0.11.0 | <https://github.com/AdamNaj/ThemesForSitecore/releases/download/v0.11.0/themes-for-sitecore-0.11.0.scwdp.zip> |
 | Cumulative hotfix for Sitecore XP 10.5[^1] | <https://support.sitecore.com/kb?id=kb_article_view&sysparm_article=KB1010636> |
 
 ## 📦 Required Files and Packages
@@ -23,6 +24,7 @@ XM Single (XM0) templates for [Sitecore 10.5][1]. These templates install a full
    - `Sitecore.IdentityServer 9.0 rev. 7 (OnPrem)_identityserver.scwdp.zip` (extract from _Packages for XM Scaled_ for _On Premises deployment_)
    - `Sitecore.ManagementServices 5.2.129.scwdp.zip`
    - `Sitecore.PowerShell.Extensions-9.0.2-IAR.scwdp.zip`
+   - `themes-for-sitecore-0.11.0.scwdp.zip`
    - `Sitecore 10.5.1 rev. 014791 PRE (XM) (OnPrem)_cm.cumulative.delta.scwdp.zip`[^1] (extract from `Sitecore 10.5.1 rev. 014791 (CUMULATIVE DELTA WDP XM1 packages).zip`)
    - `Sitecore.IdentityServer 9.0 rev. 7 (OnPrem)_identityserver.cumulative.delta.scwdp.zip`[^1] (extract from `Sitecore 10.5.1 rev. 014791 (CUMULATIVE DELTA WDP XM1 packages).zip`)
 

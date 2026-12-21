@@ -51,6 +51,8 @@ $HeadlessServicesPackage = (Get-ChildItem "$SCInstallRoot\packages\Sitecore Head
 $SPEPackage = (Get-ChildItem "$SCInstallRoot\packages\Sitecore.PowerShell.Extensions*.scwdp.zip").FullName
 # The path to the Sitecore Experience Accelerator (XM) Package to Deploy.
 $SXAPackage = (Get-ChildItem "$SCInstallRoot\packages\Sitecore Experience Accelerator XM*.scwdp.zip").FullName
+# The path to the Themes for Sitecore Package to Deploy.
+$SitecoreThemesPackage = (Get-ChildItem "$SCInstallRoot\packages\themes-for-sitecore-*.scwdp.zip").FullName
 # The Identity Server password recovery URL, this should be the URL of the CM Instance
 $PasswordRecoveryUrl = "https://$SitecoreSiteName"
 # The URL of the Identity Server
@@ -176,6 +178,13 @@ $headlessServicesParams = @{
     SqlDbPrefix = $Prefix
 }
 
+# Install Themes for Sitecore on the XM0 CM site.
+$sitecoreThemesParams = @{
+    Path = "$SCInstallRoot\SitecoreThemes.json"
+    Package = $SitecoreThemesPackage
+    SiteName = $SitecoreSiteName
+}
+
 # Install the SXA cumulative hotfix.
 $sxaCumulativeHotfixParams = @{
     Path = "$SCInstallRoot\templates\sitecore-module-hotfix.json"
@@ -216,6 +225,7 @@ if (!$Uninstall) {
     Install-SitecoreConfiguration @sxaParams *>&1 | Tee-Object (Join-Path $LogsDirectory 'SXA-SingleDeveloper.log')
     Install-SitecoreConfiguration @managementServicesParams *>&1 | Tee-Object (Join-Path $LogsDirectory 'Sitecore.ManagementServices-SingleDeveloper.log')
     Install-SitecoreConfiguration @headlessServicesParams *>&1 | Tee-Object (Join-Path $LogsDirectory 'Sitecore.HeadlessServices-SingleDeveloper.log')
+    Install-SitecoreConfiguration @sitecoreThemesParams *>&1 | Tee-Object (Join-Path $LogsDirectory 'SitecoreThemes-SingleDeveloper.log')
     if ($Update) {
         Install-SitecoreConfiguration @sxaCumulativeHotfixParams *>&1 | Tee-Object (Join-Path $LogsDirectory 'SXA-Cumulative-Hotfix.log')
         Install-SitecoreConfiguration @speParams *>&1 | Tee-Object (Join-Path $LogsDirectory 'SPE-SingleDeveloper.log')

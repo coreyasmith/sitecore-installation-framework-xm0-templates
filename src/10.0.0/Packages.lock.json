@@ -42,6 +42,11 @@
             "Sha256": "51BF21EAEACF2A49A075F2B3F2F9409ECE83A322B7CECE5A11965CCACB1A721D"
         },
         {
+            "Name": "themes-for-sitecore-0.11.0.scwdp.zip",
+            "Length": 8137607,
+            "Sha256": "49DEF99A1C0CFBABF3131CDE8B122379B85844E4150BF87110BA22F7D39E8213"
+        },
+        {
             "Name": "SC Hotfix 591876-1.zip",
             "Length": 4036108,
             "Sha256": "E239EB04CE4C45E7F269C605E8F87B575F9530F7AEB04807BDDB25A3924727E3"

@@ -12,6 +12,7 @@ XM Single (XM0) templates for [Sitecore 10.2 Update-2][1]. These templates insta
 | Sitecore Headless Rendering 20.0.2 | <https://developers.sitecore.com/downloads/Sitecore_Headless_Rendering/20x/Sitecore_Headless_Rendering_2002> |
 | Sitecore Management Services 5.2.129 | <https://developers.sitecore.com/downloads/Sitecore_CLI/7x/Sitecore_CLI_7024> |
 | Sitecore PowerShell Extensions 9.0.2 | <https://github.com/SitecorePowerShell/Console/releases/download/9.0.2/Sitecore.PowerShell.Extensions-9.0.2-IAR.scwdp.zip> |
+| Themes for Sitecore 0.11.0 | <https://github.com/AdamNaj/ThemesForSitecore/releases/download/v0.11.0/themes-for-sitecore-0.11.0.scwdp.zip> |
 | Cumulative hotfix for Sitecore XP 10.2[^1] | <https://support.sitecore.com/kb?id=kb_article_view&sysparm_article=KB1001439> |
 | Cumulative hotfix for SXA 10.2.0[^1] | <https://support.sitecore.com/kb?id=kb_article_view&sysparm_article=KB1001757> |
 | Cumulative hotfixes for Sitecore Headless Rendering 20[^1] | <https://support.sitecore.com/kb?id=kb_article_view&sysparm_article=KB1003202> |
@@ -28,6 +29,7 @@ XM Single (XM0) templates for [Sitecore 10.2 Update-2][1]. These templates insta
    - `Sitecore.IdentityServer.UpgradeScripts.8.0.zip` (_Identity Server Upgrade Script_ for _On-premises deployments_)
    - `Sitecore.ManagementServices 5.2.129.scwdp.zip`
    - `Sitecore.PowerShell.Extensions-9.0.2-IAR.scwdp.zip`
+   - `themes-for-sitecore-0.11.0.scwdp.zip`
    - `Sitecore 10.2.3 rev. 014675 PRE (XM) (OnPrem)_cm.delta.scwdp.zip`[^1] (extract from `Sitecore 10.2.3 rev. 014675 (DELTA WDP XM1 packages).zip`)
    - `Sitecore.IdentityServer 8.0 rev. 37 (OnPrem)_identityserver.delta.scwdp.zip`[^1] (extract from `Sitecore 10.2.3 rev. 014675 (DELTA WDP XM1 packages).zip`)
    - `SC Hotfix 609694-1 Layout Service 8.1.0.zip` (Cumulative hotfixes for Sitecore Headless Rendering 20)

@@ -12,6 +12,7 @@ XM Single (XM0) templates for [Sitecore 10.0][1]. These templates install a full
 | Sitecore Headless Rendering 15.0.1 | <https://developers.sitecore.com/downloads/Sitecore_Headless_Rendering/150/Sitecore_Headless_Rendering_1501> |
 | Sitecore Management Services 2.0.0 | <https://developers.sitecore.com/downloads/Sitecore_CLI/2x/Sitecore_CLI_200> |
 | Sitecore PowerShell Extensions 9.0.2 | <https://github.com/SitecorePowerShell/Console/releases/download/9.0.2/Sitecore.PowerShell.Extensions-9.0.2.scwdp.zip> |
+| Themes for Sitecore 0.11.0 | <https://github.com/AdamNaj/ThemesForSitecore/releases/download/v0.11.0/themes-for-sitecore-0.11.0.scwdp.zip> |
 | Cumulative hotfix for Sitecore 10.0.0 (XM)[^1] | <https://support.sitecore.com/kb?id=kb_article_view&sysparm_article=KB1001333> |
 | Cumulative hotfix for SXA 10.0.0[^1] | <https://support.sitecore.com/kb?id=kb_article_view&sysparm_article=KB1001755> |
 | Security Bulletin SC2025-001-7922[^2] | <https://support.sitecore.com/kb?id=kb_article_view&sysparm_article=KB1003633> |
@@ -31,6 +32,7 @@ XM Single (XM0) templates for [Sitecore 10.0][1]. These templates install a full
    - `Sitecore.IdentityServer.UpgradeScripts.8.0.zip` (_Identity Server Upgrade Script_ for _On-premises deployments_)
    - `Sitecore.ManagementServices 2.0.0-r00202.scwdp.zip`
    - `Sitecore.PowerShell.Extensions-9.0.2.scwdp.zip`
+   - `themes-for-sitecore-0.11.0.scwdp.zip`
    - `SC Hotfix 591876-1.zip` (Cumulative hotfix for Sitecore 10.0.0)
    - `SC Hotfix SXA-8159-1 10.0.0.3138.zip` (Cumulative hotfix for SXA 10.0.0)
    - `Sitecore.Support.PDXP-9109.zip` (Security Bulletin SC2025-002-9109)
