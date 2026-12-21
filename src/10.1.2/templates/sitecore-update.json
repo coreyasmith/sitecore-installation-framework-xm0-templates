@@ -45,14 +45,14 @@
             "Type": "TransformXmlDoc",
             "Params": {
                 "RootDirectoryPath": "[variable('Site.PhysicalPath')]",
-                "XdtDirectory": "[joinpath(variable('Files.Directory'), '10.1.4-rev-013779', 'xdts')]"
+                "XdtDirectory": "[joinpath(variable('Files.Directory'), '10.1.4-rev-014877', 'xdts')]"
             }
         },
         "CopyPatchFiles": {
             "Description": "Copies the cumulative update instruction patch files into the website.",
             "Type": "Copy",
             "Params": {
-                "Source": "[joinpath(variable('Files.Directory'), '10.1.4-rev-013779', 'files', '*')]",
+                "Source": "[joinpath(variable('Files.Directory'), '10.1.4-rev-014877', 'files', '*')]",
                 "Destination": "[variable('Site.PhysicalPath')]"
             }
         },

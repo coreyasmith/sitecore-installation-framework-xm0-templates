@@ -1,6 +1,6 @@
 # 🏗️ XM Single (XM0) templates for Sitecore 10.1 Update-1
 
-XM Single (XM0) templates for [Sitecore 10.1 Update-1][1]. These templates install a full headless stack with the latest cumulative hotfixes[^1] and security bulletins.
+XM Single (XM0) templates for [Sitecore 10.1 Update-1][1]. These templates install a full headless stack with the latest cumulative hotfixes[^1].
 
 ## ⭐ Packages Installed
 
@@ -15,7 +15,6 @@ XM Single (XM0) templates for [Sitecore 10.1 Update-1][1]. These templates insta
 | Cumulative hotfix for Sitecore XP 10.1[^1][^2] | <https://support.sitecore.com/kb?id=kb_article_view&sysparm_article=KB1001300> |
 | Cumulative hotfix for SXA 10.1.0[^1] | <https://support.sitecore.com/kb?id=kb_article_view&sysparm_article=KB1001756> |
 | Cumulative hotfixes for Sitecore Headless Rendering 18[^1] | <https://support.sitecore.com/kb?id=kb_article_view&sysparm_article=KB1003204> |
-| Security Bulletin SC2025-001-7922[^3] | <https://support.sitecore.com/kb?id=kb_article_view&sysparm_article=KB1003633> |
 
 ## 📦 Required Files and Packages
 
@@ -29,8 +28,8 @@ XM Single (XM0) templates for [Sitecore 10.1 Update-1][1]. These templates insta
    - `Sitecore.IdentityServer.UpgradeScripts.8.0.zip` (_Identity Server Upgrade Script_ for _On-premises deployments_)
    - `Sitecore.ManagementServices 5.2.129.scwdp.zip`
    - `Sitecore.PowerShell.Extensions-9.0.2.scwdp.zip`
-   - `Sitecore 10.1.4 rev. 013779 PRE (XM) (OnPrem)_cm.cumulative.delta.scwdp.zip`[^1] (extract from `Sitecore 10.1.4 rev. 013779 (CUMULATIVE DELTA WDP XM1 packages).zip`)
-   - `Sitecore.IdentityServer 8.0 rev. 28 (OnPrem)_identityserver.cumulative.delta.scwdp.zip`[^1] (extract from `Sitecore 10.1.4 rev. 013779 (CUMULATIVE DELTA WDP XM1 packages).zip`)
+   - `Sitecore 10.1.4 rev. 014877 PRE (XM) (OnPrem)_cm.cumulative.delta.scwdp.zip`[^1] (extract from `Sitecore 10.1.4 rev. 014877 (CUMULATIVE DELTA WDP XM1 packages).zip`)
+   - `Sitecore.IdentityServer 8.0 rev. 28 (OnPrem)_identityserver.cumulative.delta.scwdp.zip`[^1] (extract from `Sitecore 10.1.4 rev. 014877 (CUMULATIVE DELTA WDP XM1 packages).zip`)
    - `SC Hotfix SXA-8159-1 10.1.0.3751.zip` (Cumulative hotfix for SXA 10.1.0)
    - `SC Hotfix-549890-1 Layout Service 7.1.0.zip` (Cumulative hotfixes for Sitecore Headless Rendering 18)
    - `SC Hotfix-569574-1 GraphQL 5.1.0.zip` (Cumulative hotfixes for Sitecore Headless Rendering 18)
@@ -49,7 +48,7 @@ XM Single (XM0) templates for [Sitecore 10.1 Update-1][1]. These templates insta
 4. Install Solr with `Solr-SingleDeveloper.ps1`.
 5. Update variables in [`XM0-SingleDeveloper.ps1`](./XM0-SingleDeveloper.ps1) (e.g., `$SqlAdminPassword`).
 6. Install Sitecore with `XM0-SingleDeveloper.ps1`.
-7. Install Sitecore cumulative hotfixes and security bulletins with `XM0-SingleDeveloper.ps1 -Update`.
+7. Install Sitecore cumulative hotfixes with `XM0-SingleDeveloper.ps1 -Update`.
 
 ### Module Install Notes
 
@@ -63,7 +62,6 @@ XM Single (XM0) templates for [Sitecore 10.1 Update-1][1]. These templates insta
 
 [^1]: Sitecore Support releases new versions of cumulative hotfixes on a regular basis. When they publish a new version, the old versions are removed from their downloads. The cumulative hotfix versions listed here may not reflect the most recent version. If the currently available version does not work with these templates, please open an issue.
 [^2]: Use the download link in the _Cumulative hotfix on top of the latest update_ section, not the _Cumulative hotfix on top of any updates_ section.
-[^3]: There is no package for this bulletin. The patch is applied through [templates/files/sc2025-001-7922/Web.config.xdt](templates/files/sc2025-001-7922/Web.config.xdt).
 
 [1]: https://developers.sitecore.com/downloads/Sitecore_Experience_Platform/101/Sitecore_Experience_Platform_101_Update1
 [2]: https://developers.sitecore.com/downloads/Sitecore_Azure_Toolkit/3x/Sitecore_Azure_Toolkit_300

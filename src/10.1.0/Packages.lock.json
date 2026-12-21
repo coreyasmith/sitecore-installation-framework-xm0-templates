@@ -42,14 +42,14 @@
             "Sha256": "51BF21EAEACF2A49A075F2B3F2F9409ECE83A322B7CECE5A11965CCACB1A721D"
         },
         {
-            "Name": "Sitecore 10.1.4 rev. 013779 PRE (XM) (OnPrem)_cm.cumulative.delta.scwdp.zip",
-            "Length": 31411388,
-            "Sha256": "2D6059ED91F7CD6D91C8C3BFE8DD74E7B866C411019693A172E9ECA39B4AA92D"
+            "Name": "Sitecore 10.1.4 rev. 014877 PRE (XM) (OnPrem)_cm.cumulative.delta.scwdp.zip",
+            "Length": 58316361,
+            "Sha256": "FB805738DE8FC8A4006243E05D2B9E9443CB3D744947A7BF474BAE92B0CF0686"
         },
         {
             "Name": "Sitecore.IdentityServer 8.0 rev. 28 (OnPrem)_identityserver.cumulative.delta.scwdp.zip",
             "Length": 2793,
-            "Sha256": "00E2DA131E3F545BD080C0DD65E540D64B9E3CF5A5F4E90BE0F74C30BCC6F371"
+            "Sha256": "FFB1550CF48B352A728E4206BB571D6436D631AF1E42257CFE60BAC402967224"
         },
         {
             "Name": "SC Hotfix SXA-8159-1 10.1.0.3751.zip",
